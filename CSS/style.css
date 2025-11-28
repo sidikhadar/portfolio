@@ -1,0 +1,343 @@
+body {
+    margin: 0;
+    background-color: #f9f9fb;
+    color: #2d2d2d;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    color: rgb(4, 31, 96);
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+
+nav ul {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    color: rgb(7, 3, 59);
+    font-weight: 500;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #679ff3;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+nav a:hover,
+nav a.active {
+    color: #06044e;
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.presentation img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #5a2d82;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.presentation img:hover {
+    border-color: #1f0361;
+    transform: scale(1.05);
+}
+
+
+.presentation .texte {
+    max-width: 500px;
+    text-align: center;
+}
+
+.presentation h2 {
+    font-size: 2rem;
+    color: #5a2d82;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.presentation p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #5a2d82, #3b82f6);
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #3b82f6, #5a2d82);
+}
+
+footer {
+    color: rgb(46, 5, 128);
+    text-align: center;
+    padding: 18px;
+    margin-top: 60px;
+    font-size: 0.95rem;
+}
+
+
+/* ---- STYLE POUR PAGE PROJETS ---- */
+
+.projets-liste {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+.projet {
+    background-color: #fff;
+    padding: 20px;
+    width: 280px;
+    /* Taille fixe pour 2 par ligne */
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.projet:hover {
+    transform: scale(1.05);
+}
+
+.projet img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border: 3px solid #5a2d82;
+}
+
+.projet h3 {
+    font-size: 1.3rem;
+    color: #5a2d82;
+    margin-bottom: 12px;
+}
+
+
+/* ---- STYLE POUR PAGE PROJET SHERATON ---- */
+
+.projets-liste {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.projet {
+    width: 280px;
+    text-align: center;
+}
+
+.projet img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #5a2d82;
+    margin-bottom: 10px;
+}
+
+.projet h3 {
+    font-size: 1.2rem;
+    color: #5a2d82;
+    margin-bottom: 15px;
+}
+
+.texte-projet {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+
+
+/* ---- STYLE POUR PAGE PROJET agriculture ---- */
+
+.projets-liste {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.projet {
+    width: 280px;
+    text-align: center;
+}
+
+.projet img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #5a2d82;
+    margin-bottom: 10px;
+}
+
+.projet h3 {
+    font-size: 1.2rem;
+    color: #5a2d82;
+    margin-bottom: 15px;
+}
+
+.texte-projet {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* ---- STYLE POUR PAGE PROJET ENERGIE DE SOLEIL ---- */
+
+.projets-liste {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.projet {
+    width: 280px;
+    text-align: center;
+}
+
+.projet img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #5a2d82;
+    margin-bottom: 10px;
+}
+
+.projet h3 {
+    font-size: 1.2rem;
+    color: #5a2d82;
+    margin-bottom: 15px;
+}
+
+.texte-projet {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+
+/* ---- STYLE POUR PAGE PROJET les routiers  ---- */
+
+.projets-liste {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.projet {
+    width: 280px;
+    text-align: center;
+}
+
+.projet img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #5a2d82;
+    margin-bottom: 10px;
+}
+
+.projet h3 {
+    font-size: 1.2rem;
+    color: #5a2d82;
+    margin-bottom: 15px;
+}
+
+.texte-projet {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.texte-projet .highlight {
+    font-weight: bold;
+    color: #222;
+    /* plus foncé que le reste du texte */
+    margin-bottom: 20px;
+    font-size: 1.15rem;
+}
